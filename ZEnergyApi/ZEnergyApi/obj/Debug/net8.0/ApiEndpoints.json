@@ -1,0 +1,214 @@
+[
+  {
+    "ContainingType": "ZEnergyApi.Controllers.CarController",
+    "Method": "Create",
+    "RelativePath": "api/Car/Create",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "carDTO",
+        "Type": "ZEnergyEntities.CarDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ZEnergyApi.Controllers.CarController",
+    "Method": "Delete",
+    "RelativePath": "api/Car/Delete/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ZEnergyApi.Controllers.CarController",
+    "Method": "GetAll",
+    "RelativePath": "api/Car/GetAll",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ZEnergyApi.Controllers.CarController",
+    "Method": "GetById",
+    "RelativePath": "api/Car/GetById/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ZEnergyApi.Controllers.CarController",
+    "Method": "GetByPlateNumber",
+    "RelativePath": "api/Car/GetByPlateNumber/plate/{plate}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "plate",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ZEnergyApi.Controllers.CarController",
+    "Method": "Update",
+    "RelativePath": "api/Car/Update",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "carDTO",
+        "Type": "ZEnergyEntities.CarDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ZEnergyApi.Controllers.StationController",
+    "Method": "Create",
+    "RelativePath": "api/Station/Create",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "stationDTO",
+        "Type": "ZEnergyEntities.StationDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ZEnergyApi.Controllers.StationController",
+    "Method": "Delete",
+    "RelativePath": "api/Station/Delete/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ZEnergyApi.Controllers.StationController",
+    "Method": "GetAll",
+    "RelativePath": "api/Station/GetAll",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ZEnergyApi.Controllers.StationController",
+    "Method": "GetAllByAddress",
+    "RelativePath": "api/Station/GetAllByAddress/address/all/{address}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "address",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ZEnergyApi.Controllers.StationController",
+    "Method": "GetByAddress",
+    "RelativePath": "api/Station/GetByAddress/address/{address}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "address",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ZEnergyApi.Controllers.StationController",
+    "Method": "GetById",
+    "RelativePath": "api/Station/GetById/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ZEnergyApi.Controllers.StationController",
+    "Method": "GetCoordinates",
+    "RelativePath": "api/Station/GetCoordinates/coordinates/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ZEnergyApi.Controllers.StationController",
+    "Method": "Update",
+    "RelativePath": "api/Station/Update",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "stationDTO",
+        "Type": "ZEnergyEntities.StationDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

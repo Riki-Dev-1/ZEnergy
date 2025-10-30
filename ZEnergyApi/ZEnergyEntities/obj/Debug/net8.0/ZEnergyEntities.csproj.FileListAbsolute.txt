@@ -1,0 +1,11 @@
+C:\Users\rivkak.SYNEL.000\Desktop\Server\ZEnergyApi\ZEnergyEntities\bin\Debug\net8.0\ZEnergyEntities.deps.json
+C:\Users\rivkak.SYNEL.000\Desktop\Server\ZEnergyApi\ZEnergyEntities\bin\Debug\net8.0\ZEnergyEntities.dll
+C:\Users\rivkak.SYNEL.000\Desktop\Server\ZEnergyApi\ZEnergyEntities\bin\Debug\net8.0\ZEnergyEntities.pdb
+C:\Users\rivkak.SYNEL.000\Desktop\Server\ZEnergyApi\ZEnergyEntities\obj\Debug\net8.0\ZEnergyEntities.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rivkak.SYNEL.000\Desktop\Server\ZEnergyApi\ZEnergyEntities\obj\Debug\net8.0\ZEnergyEntities.AssemblyInfoInputs.cache
+C:\Users\rivkak.SYNEL.000\Desktop\Server\ZEnergyApi\ZEnergyEntities\obj\Debug\net8.0\ZEnergyEntities.AssemblyInfo.cs
+C:\Users\rivkak.SYNEL.000\Desktop\Server\ZEnergyApi\ZEnergyEntities\obj\Debug\net8.0\ZEnergyEntities.csproj.CoreCompileInputs.cache
+C:\Users\rivkak.SYNEL.000\Desktop\Server\ZEnergyApi\ZEnergyEntities\obj\Debug\net8.0\ZEnergyEntities.dll
+C:\Users\rivkak.SYNEL.000\Desktop\Server\ZEnergyApi\ZEnergyEntities\obj\Debug\net8.0\refint\ZEnergyEntities.dll
+C:\Users\rivkak.SYNEL.000\Desktop\Server\ZEnergyApi\ZEnergyEntities\obj\Debug\net8.0\ZEnergyEntities.pdb
+C:\Users\rivkak.SYNEL.000\Desktop\Server\ZEnergyApi\ZEnergyEntities\obj\Debug\net8.0\ref\ZEnergyEntities.dll

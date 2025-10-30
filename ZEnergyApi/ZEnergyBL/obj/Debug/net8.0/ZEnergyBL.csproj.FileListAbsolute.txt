@@ -1,0 +1,17 @@
+C:\Users\rivkak.SYNEL.000\Desktop\Server\ZEnergyApi\ZEnergyBL\obj\Debug\net8.0\ZEnergyBL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rivkak.SYNEL.000\Desktop\Server\ZEnergyApi\ZEnergyBL\obj\Debug\net8.0\ZEnergyBL.AssemblyInfoInputs.cache
+C:\Users\rivkak.SYNEL.000\Desktop\Server\ZEnergyApi\ZEnergyBL\obj\Debug\net8.0\ZEnergyBL.AssemblyInfo.cs
+C:\Users\rivkak.SYNEL.000\Desktop\Server\ZEnergyApi\ZEnergyBL\obj\Debug\net8.0\ZEnergyBL.csproj.CoreCompileInputs.cache
+C:\Users\rivkak.SYNEL.000\Desktop\Server\ZEnergyApi\ZEnergyBL\bin\Debug\net8.0\ZEnergyBL.deps.json
+C:\Users\rivkak.SYNEL.000\Desktop\Server\ZEnergyApi\ZEnergyBL\bin\Debug\net8.0\ZEnergyBL.dll
+C:\Users\rivkak.SYNEL.000\Desktop\Server\ZEnergyApi\ZEnergyBL\bin\Debug\net8.0\ZEnergyBL.pdb
+C:\Users\rivkak.SYNEL.000\Desktop\Server\ZEnergyApi\ZEnergyBL\obj\Debug\net8.0\ZEnergyBL.dll
+C:\Users\rivkak.SYNEL.000\Desktop\Server\ZEnergyApi\ZEnergyBL\obj\Debug\net8.0\refint\ZEnergyBL.dll
+C:\Users\rivkak.SYNEL.000\Desktop\Server\ZEnergyApi\ZEnergyBL\obj\Debug\net8.0\ZEnergyBL.pdb
+C:\Users\rivkak.SYNEL.000\Desktop\Server\ZEnergyApi\ZEnergyBL\obj\Debug\net8.0\ref\ZEnergyBL.dll
+C:\Users\rivkak.SYNEL.000\Desktop\Server\ZEnergyApi\ZEnergyBL\bin\Debug\net8.0\ZEnergyEntities.dll
+C:\Users\rivkak.SYNEL.000\Desktop\Server\ZEnergyApi\ZEnergyBL\bin\Debug\net8.0\ZEnergyEntities.pdb
+C:\Users\rivkak.SYNEL.000\Desktop\Server\ZEnergyApi\ZEnergyBL\obj\Debug\net8.0\ZEnergyBL.csproj.AssemblyReference.cache
+C:\Users\rivkak.SYNEL.000\Desktop\Server\ZEnergyApi\ZEnergyBL\obj\Debug\net8.0\ZEnergyBL.csproj.Up2Date
+C:\Users\rivkak.SYNEL.000\Desktop\Server\ZEnergyApi\ZEnergyBL\bin\Debug\net8.0\ZEnergyDAL.dll
+C:\Users\rivkak.SYNEL.000\Desktop\Server\ZEnergyApi\ZEnergyBL\bin\Debug\net8.0\ZEnergyDAL.pdb

@@ -1,0 +1,14 @@
+C:\Users\rivkak.SYNEL.000\Desktop\Server\ZEnergyApi\ZEnergyDAL\bin\Debug\net8.0\ZEnergyDAL.deps.json
+C:\Users\rivkak.SYNEL.000\Desktop\Server\ZEnergyApi\ZEnergyDAL\bin\Debug\net8.0\ZEnergyDAL.runtimeconfig.json
+C:\Users\rivkak.SYNEL.000\Desktop\Server\ZEnergyApi\ZEnergyDAL\bin\Debug\net8.0\ZEnergyDAL.dll
+C:\Users\rivkak.SYNEL.000\Desktop\Server\ZEnergyApi\ZEnergyDAL\bin\Debug\net8.0\ZEnergyDAL.pdb
+C:\Users\rivkak.SYNEL.000\Desktop\Server\ZEnergyApi\ZEnergyDAL\obj\Debug\net8.0\ZEnergyDAL.csproj.AssemblyReference.cache
+C:\Users\rivkak.SYNEL.000\Desktop\Server\ZEnergyApi\ZEnergyDAL\obj\Debug\net8.0\ZEnergyDAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rivkak.SYNEL.000\Desktop\Server\ZEnergyApi\ZEnergyDAL\obj\Debug\net8.0\ZEnergyDAL.AssemblyInfoInputs.cache
+C:\Users\rivkak.SYNEL.000\Desktop\Server\ZEnergyApi\ZEnergyDAL\obj\Debug\net8.0\ZEnergyDAL.AssemblyInfo.cs
+C:\Users\rivkak.SYNEL.000\Desktop\Server\ZEnergyApi\ZEnergyDAL\obj\Debug\net8.0\ZEnergyDAL.csproj.CoreCompileInputs.cache
+C:\Users\rivkak.SYNEL.000\Desktop\Server\ZEnergyApi\ZEnergyDAL\obj\Debug\net8.0\ZEnergyDAL.dll
+C:\Users\rivkak.SYNEL.000\Desktop\Server\ZEnergyApi\ZEnergyDAL\obj\Debug\net8.0\refint\ZEnergyDAL.dll
+C:\Users\rivkak.SYNEL.000\Desktop\Server\ZEnergyApi\ZEnergyDAL\obj\Debug\net8.0\ZEnergyDAL.pdb
+C:\Users\rivkak.SYNEL.000\Desktop\Server\ZEnergyApi\ZEnergyDAL\obj\Debug\net8.0\ZEnergyDAL.genruntimeconfig.cache
+C:\Users\rivkak.SYNEL.000\Desktop\Server\ZEnergyApi\ZEnergyDAL\obj\Debug\net8.0\ref\ZEnergyDAL.dll
